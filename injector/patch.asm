@@ -1,0 +1,10 @@
+.org 0x78b4
+	ld	(iy + 0d), 0x11
+	ld	(iy + 1d), 0x22
+	ld	(iy + 2d), 0x33
+	ld	(iy + 3d), 0x44
+	ld	(iy + 4d), 0x55
+	ld	(iy + 5d), 0x66
+	jr	jump
+.org 0x7906
+jump:
